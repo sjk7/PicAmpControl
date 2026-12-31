@@ -66,7 +66,7 @@ jobs:
         uses: dawidd6/action-download-artifact@v3
         with:
           run_id: ${{ github.event.workflow_run.id }}
-          name: firmware-${{ github.event.workflow_run.head_sha }}
+          name: firmware-PIC18F47Q10-${{ github.event.workflow_run.head_sha }}
           path: dist
           if_no_artifact_found: fail
 
